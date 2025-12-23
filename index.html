@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Just For You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>Hey You 💖</h1>
+    <p>
+      I made this little page just to tell you something special.<br>
+      Every time I talk to you, my day becomes better.
+    </p>
+
+    <button onclick="showLove()">Click Me 🌸</button>
+
+    <p id="loveText" class="hidden">
+      I really like you ❤️
+    </p>
+  </div>
+
+  <script>
+    function showLove() {
+      document.getElementById("loveText").classList.remove("hidden");
+    }
+  </script>
+
+</body>
+</html>
